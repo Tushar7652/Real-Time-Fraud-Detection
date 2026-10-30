@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# ML Models (Generated locally)
+*.pkl
+
+# MLflow local storage
+mlruns/
