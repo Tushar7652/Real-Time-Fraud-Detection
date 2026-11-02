@@ -17,6 +17,15 @@ This project simulates a production-grade streaming environment:
 - **Containerization:** Docker Compose
 - **Language:** Python
 
+## 📊 Model Performance
+- **Algorithm:** XGBoost Classifier
+- **Class Imbalance:** Addressed via SMOTE
+- **AUC-ROC Score:** 0.8825
+- **Recall:** 75.47% (Optimized to catch fraud, prioritizing low false negatives)
+- **Precision:** 15.25%
+- **Real-Time Latency:** ~5ms
+- **Throughput:** ~9 transactions/second
+
 ## 🚀 How to Run Locally
 
 ### 1. Start the Infrastructure
